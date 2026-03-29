@@ -13,7 +13,6 @@
     --white: #f0ece4;
     --dim: #8a8680;
     --accent: #c8b89a;
-    --danger: #7a3a2a;
     --danger-text: #d4816a;
     --note: #2a3040;
     --note-text: #7a9cc0;
@@ -21,9 +20,7 @@
     --resource-text: #7ab87a;
     --resource-border: #3a5a3a;
   }
-
   * { margin: 0; padding: 0; box-sizing: border-box; }
-
   body {
     background: var(--bg);
     color: var(--white);
@@ -34,337 +31,92 @@
     margin: 0 auto;
     padding: 80px 40px 120px;
   }
-
-  /* ── HEADER ── */
-  .doc-header {
-    border-bottom: 1px solid #333;
-    padding-bottom: 48px;
-    margin-bottom: 64px;
-  }
-
-  .doc-label {
-    font-family: 'Space Mono', monospace;
-    font-size: 10px;
-    letter-spacing: 0.25em;
-    text-transform: uppercase;
-    color: var(--dim);
-    margin-bottom: 20px;
-  }
-
-  h1 {
-    font-size: clamp(2.4rem, 5vw, 3.6rem);
-    font-weight: normal;
-    line-height: 1.15;
-    color: var(--white);
-    margin-bottom: 24px;
-  }
-
-  h1 em {
-    font-style: italic;
-    color: var(--accent);
-  }
-
-  .doc-subtitle {
-    font-size: 1.05rem;
-    color: var(--dim);
-    font-style: italic;
-    max-width: 560px;
-    line-height: 1.7;
-  }
-
-  /* ── PREAMBLE ── */
-  .preamble {
-    background: var(--surface);
-    border-left: 3px solid var(--accent);
-    padding: 32px 36px;
-    margin-bottom: 72px;
-    font-style: italic;
-    font-size: 1.05rem;
-    color: var(--accent);
-    line-height: 1.9;
-  }
-
-  .preamble strong {
-    font-style: normal;
-    display: block;
-    margin-bottom: 12px;
-    font-size: 0.8rem;
-    font-family: 'Space Mono', monospace;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    color: var(--dim);
-  }
-
-  /* ── STAGE HEADERS ── */
-  .stage {
-    margin-bottom: 80px;
-  }
-
-  .stage-label {
-    font-family: 'Space Mono', monospace;
-    font-size: 9px;
-    letter-spacing: 0.3em;
-    text-transform: uppercase;
-    color: var(--dim);
-    margin-bottom: 10px;
-  }
-
-  h2 {
-    font-size: 1.9rem;
-    font-weight: normal;
-    line-height: 1.2;
-    margin-bottom: 28px;
-    color: var(--white);
-    border-bottom: 1px solid #2a2c2e;
-    padding-bottom: 16px;
-  }
-
-  h3 {
-    font-size: 1.2rem;
-    font-weight: normal;
-    color: var(--accent);
-    margin: 36px 0 14px;
-    font-style: italic;
-  }
-
-  p {
-    margin-bottom: 18px;
-    color: #ccc8c0;
-  }
-
-  p strong {
-    color: var(--white);
-    font-weight: normal;
-    font-style: italic;
-  }
-
-  /* ── EXERCISE BLOCKS ── */
-  .exercise {
-    background: var(--surface2);
-    border: 1px solid #2e3032;
-    border-top: 2px solid var(--accent);
-    padding: 28px 32px;
-    margin: 28px 0;
-  }
-
-  .exercise-label {
-    font-family: 'Space Mono', monospace;
-    font-size: 9px;
-    letter-spacing: 0.25em;
-    text-transform: uppercase;
-    color: var(--dim);
-    margin-bottom: 10px;
-  }
-
-  .exercise h4 {
-    font-size: 1.05rem;
-    font-weight: normal;
-    color: var(--white);
-    margin-bottom: 12px;
-  }
-
-  .exercise p {
-    font-size: 0.95rem;
-    margin-bottom: 10px;
-  }
-
+  .doc-header { border-bottom: 1px solid #333; padding-bottom: 48px; margin-bottom: 64px; }
+  .doc-label { font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--dim); margin-bottom: 20px; }
+  h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); font-weight: normal; line-height: 1.15; color: var(--white); margin-bottom: 24px; }
+  h1 em { font-style: italic; color: var(--accent); }
+  .doc-subtitle { font-size: 1.05rem; color: var(--dim); font-style: italic; max-width: 560px; line-height: 1.7; }
+  .preamble { background: var(--surface); border-left: 3px solid var(--accent); padding: 32px 36px; margin-bottom: 72px; font-style: italic; font-size: 1.05rem; color: var(--accent); line-height: 1.9; }
+  .preamble strong { font-style: normal; display: block; margin-bottom: 12px; font-size: 0.8rem; font-family: 'Space Mono', monospace; letter-spacing: 0.15em; text-transform: uppercase; color: var(--dim); }
+  .stage { margin-bottom: 80px; }
+  .stage-label { font-family: 'Space Mono', monospace; font-size: 9px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--dim); margin-bottom: 10px; }
+  h2 { font-size: 1.9rem; font-weight: normal; line-height: 1.2; margin-bottom: 28px; color: var(--white); border-bottom: 1px solid #2a2c2e; padding-bottom: 16px; }
+  h3 { font-size: 1.2rem; font-weight: normal; color: var(--accent); margin: 36px 0 14px; font-style: italic; }
+  p { margin-bottom: 18px; color: #ccc8c0; }
+  p strong { color: var(--white); font-weight: normal; font-style: italic; }
+  .exercise { background: var(--surface2); border: 1px solid #2e3032; border-top: 2px solid var(--accent); padding: 28px 32px; margin: 28px 0; }
+  .exercise-label { font-family: 'Space Mono', monospace; font-size: 9px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--dim); margin-bottom: 10px; }
+  .exercise h4 { font-size: 1.05rem; font-weight: normal; color: var(--white); margin-bottom: 12px; }
+  .exercise p { font-size: 0.95rem; margin-bottom: 10px; }
   .exercise p:last-child { margin-bottom: 0; }
 
-  /* ── RESOURCE PLACEHOLDERS ── */
-  .resource {
-    background: var(--resource);
-    border: 1px dashed var(--resource-border);
-    padding: 20px 28px;
-    margin: 24px 0;
-    display: flex;
-    align-items: flex-start;
-    gap: 16px;
-  }
+  /* VIDEO CARDS */
+  .video-card { display: block; text-decoration: none; background: var(--resource); border: 1px solid var(--resource-border); margin: 24px 0; overflow: hidden; transition: border-color 0.2s ease, transform 0.15s ease; }
+  .video-card:hover { border-color: var(--resource-text); transform: translateY(-2px); }
+  .video-card-tag { font-family: 'Space Mono', monospace; font-size: 9px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--resource-text); padding: 12px 18px 0; display: flex; align-items: center; gap: 7px; }
+  .video-card-tag::before { content: '▶'; font-size: 9px; }
+  .video-card-inner { display: flex; align-items: stretch; }
+  .video-thumb { width: 196px; flex-shrink: 0; position: relative; overflow: hidden; background: #111; }
+  .video-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: 0.82; transition: opacity 0.2s ease; }
+  .video-card:hover .video-thumb img { opacity: 1; }
+  .play-btn { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 38px; height: 38px; background: rgba(0,0,0,0.72); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 13px; padding-left: 3px; pointer-events: none; }
+  .video-card-text { padding: 14px 18px 18px; flex: 1; }
+  .video-title { font-family: 'IM Fell English', Georgia, serif; font-size: 0.98rem; color: var(--white); line-height: 1.4; margin-bottom: 6px; }
+  .video-desc { font-family: 'Space Mono', monospace; font-size: 0.72rem; color: #5a7a5a; line-height: 1.55; }
+  .video-hint { font-family: 'Space Mono', monospace; font-size: 9px; color: var(--resource-text); opacity: 0.55; margin-top: 10px; letter-spacing: 0.08em; }
 
-  .resource-icon {
-    font-family: 'Space Mono', monospace;
-    font-size: 18px;
-    color: var(--resource-text);
-    flex-shrink: 0;
-    margin-top: 2px;
-  }
-
+  /* PLACEHOLDER SLOTS */
+  .resource { background: var(--resource); border: 1px dashed var(--resource-border); padding: 18px 24px; margin: 24px 0; display: flex; align-items: flex-start; gap: 14px; }
+  .resource-icon { font-family: 'Space Mono', monospace; font-size: 16px; color: var(--resource-text); flex-shrink: 0; margin-top: 2px; }
   .resource-body {}
+  .resource-tag { font-family: 'Space Mono', monospace; font-size: 9px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--resource-text); margin-bottom: 4px; }
+  .resource p { font-size: 0.88rem; color: #5a7a5a; margin: 0; font-style: italic; }
 
-  .resource-tag {
-    font-family: 'Space Mono', monospace;
-    font-size: 9px;
-    letter-spacing: 0.25em;
-    text-transform: uppercase;
-    color: var(--resource-text);
-    margin-bottom: 4px;
-  }
+  /* DANGER */
+  .danger-zone { background: #1e1412; border: 1px solid #3a2018; border-left: 3px solid var(--danger-text); padding: 32px 36px; margin: 48px 0; }
+  .danger-header { font-family: 'Space Mono', monospace; font-size: 9px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--danger-text); margin-bottom: 18px; }
+  .danger-zone h3 { color: var(--danger-text); font-size: 1.1rem; margin-top: 0; margin-bottom: 10px; }
+  .danger-zone p { color: #b09080; font-size: 0.95rem; }
+  .danger-item { margin-bottom: 28px; padding-bottom: 28px; border-bottom: 1px solid #2a1a10; }
+  .danger-item:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
 
-  .resource p {
-    font-size: 0.9rem;
-    color: #6a8a6a;
-    margin: 0;
-    font-style: italic;
-  }
+  /* MINDSET */
+  .mindset-check { background: var(--note); border: 1px solid #2a3a50; padding: 26px 30px; margin: 40px 0; }
+  .mindset-label { font-family: 'Space Mono', monospace; font-size: 9px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--note-text); margin-bottom: 12px; }
+  .mindset-check p { color: #90a8c0; font-size: 0.95rem; font-style: italic; margin: 0; }
 
-  /* ── DANGER ZONES ── */
-  .danger-zone {
-    background: #1e1412;
-    border: 1px solid #3a2018;
-    border-left: 3px solid var(--danger-text);
-    padding: 32px 36px;
-    margin: 48px 0;
-  }
+  /* BALANCE */
+  .balance-section { background: var(--surface); border: 1px solid #2e3032; padding: 40px 44px; margin: 48px 0; }
 
-  .danger-header {
-    font-family: 'Space Mono', monospace;
-    font-size: 9px;
-    letter-spacing: 0.3em;
-    text-transform: uppercase;
-    color: var(--danger-text);
-    margin-bottom: 18px;
-  }
-
-  .danger-zone h3 {
-    color: var(--danger-text);
-    font-size: 1.15rem;
-    margin-top: 0;
-    margin-bottom: 12px;
-  }
-
-  .danger-zone p {
-    color: #b09080;
-    font-size: 0.95rem;
-  }
-
-  .danger-item {
-    margin-bottom: 28px;
-    padding-bottom: 28px;
-    border-bottom: 1px solid #2a1a10;
-  }
-
-  .danger-item:last-child {
-    margin-bottom: 0;
-    padding-bottom: 0;
-    border-bottom: none;
-  }
-
-  /* ── MINDSET CHECKPOINTS ── */
-  .mindset-check {
-    background: var(--note);
-    border: 1px solid #2a3a50;
-    padding: 28px 32px;
-    margin: 40px 0;
-  }
-
-  .mindset-label {
-    font-family: 'Space Mono', monospace;
-    font-size: 9px;
-    letter-spacing: 0.25em;
-    text-transform: uppercase;
-    color: var(--note-text);
-    margin-bottom: 14px;
-  }
-
-  .mindset-check p {
-    color: #90a8c0;
-    font-size: 0.95rem;
-    font-style: italic;
-  }
-
-  /* ── BALANCE SECTION ── */
-  .balance-section {
-    background: var(--surface);
-    border: 1px solid #2e3032;
-    padding: 40px 44px;
-    margin: 48px 0;
-  }
-
-  /* ── DIVIDERS ── */
-  .divider {
-    border: none;
-    border-top: 1px solid #252729;
-    margin: 64px 0;
-  }
-
-  .divider-text {
-    text-align: center;
-    font-family: 'Space Mono', monospace;
-    font-size: 10px;
-    letter-spacing: 0.3em;
-    color: #333;
-    text-transform: uppercase;
-    margin: 48px 0;
-    position: relative;
-  }
-
-  .divider-text::before,
-  .divider-text::after {
-    content: '';
-    position: absolute;
-    top: 50%;
-    width: 35%;
-    height: 1px;
-    background: #252729;
-  }
-
+  /* DIVIDERS */
+  .divider { border: none; border-top: 1px solid #252729; margin: 64px 0; }
+  .divider-text { text-align: center; font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.3em; color: #333; text-transform: uppercase; margin: 48px 0; position: relative; }
+  .divider-text::before, .divider-text::after { content: ''; position: absolute; top: 50%; width: 35%; height: 1px; background: #252729; }
   .divider-text::before { left: 0; }
   .divider-text::after { right: 0; }
 
-  /* ── CLOSING ── */
-  .closing {
-    border-top: 1px solid #333;
-    padding-top: 48px;
-    margin-top: 80px;
-    font-style: italic;
-    color: var(--dim);
-    font-size: 1rem;
-    line-height: 1.9;
-  }
+  /* CLOSING */
+  .closing { border-top: 1px solid #333; padding-top: 48px; margin-top: 80px; font-style: italic; color: var(--dim); font-size: 1rem; line-height: 1.9; }
+  .closing .sig { margin-top: 32px; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.15em; color: var(--accent); font-style: normal; display: block; }
 
-  .closing .sig {
-    margin-top: 32px;
-    font-family: 'Space Mono', monospace;
-    font-size: 11px;
-    letter-spacing: 0.15em;
-    color: var(--accent);
-    font-style: normal;
-  }
+  blockquote { border-left: 2px solid var(--dim); padding: 4px 24px; margin: 24px 0; font-style: italic; color: var(--dim); font-size: 1rem; }
+  ul { padding-left: 24px; margin-bottom: 18px; color: #ccc8c0; }
+  ul li { margin-bottom: 8px; font-size: 0.95rem; }
 
-  /* ── QUOTE ── */
-  blockquote {
-    border-left: 2px solid var(--dim);
-    padding: 4px 24px;
-    margin: 24px 0;
-    font-style: italic;
-    color: var(--dim);
-    font-size: 1rem;
-  }
-
-  /* ── LIST ── */
-  ul {
-    padding-left: 24px;
-    margin-bottom: 18px;
-    color: #ccc8c0;
-  }
-
-  ul li {
-    margin-bottom: 8px;
-    font-size: 0.95rem;
+  @media (max-width: 560px) {
+    body { padding: 40px 20px 80px; }
+    .video-thumb { width: 120px; }
+    .video-title { font-size: 0.88rem; }
   }
 </style>
 </head>
 <body>
 
-<!-- ═══════════════════════════════ HEADER ═══════════════════════════════ -->
-
 <header class="doc-header">
-  <p class="doc-label">A Design Document by Grimm — v1.0</p>
+  <p class="doc-label">A Design Document by Grimm — v1.1</p>
   <h1>The Path.<br><em>From First Mark<br>to Found Voice.</em></h1>
   <p class="doc-subtitle">A guide through the practice of making art — from the first line you draw to the day you stop comparing yourself to anyone else.</p>
 </header>
-
-<!-- ═══════════════════════════════ PREAMBLE ═══════════════════════════════ -->
 
 <div class="preamble">
   <strong>Read this first.</strong>
@@ -373,31 +125,41 @@
   Use it as a lantern, not a leash. The direction is yours.
 </div>
 
-<!-- ═══════════════════════════════ STAGE 0 ═══════════════════════════════ -->
+<div class="preamble">
+  <strong>One quick note.</strong>
+  All the videos listed in this document are not required to proceed.<br><br>
+  They are merely resources I've found inspirational and valuable.<br><br>
+  Take it at your own pace.
+</div>
 
+<!-- ══ STAGE 00 ══ -->
 <div class="stage">
   <p class="stage-label">Stage 00 — Before the Pencil</p>
   <h2>Find the Fun First.</h2>
 
   <p>Before a single technique. Before a single exercise. Before you open one tutorial or watch one breakdown — ask yourself a simple question: <strong>am I enjoying this?</strong></p>
-
   <p>Fun is not a reward you earn after you get good. Fun is the fuel that gets you there. If you are not enjoying the act of putting marks on a page, no amount of instruction will carry you through the years it takes to build real skill. The grind is real. The only thing that makes it sustainable is genuine love for the act itself.</p>
-
   <p>So before anything else — draw. Draw badly. Draw whatever comes to mind. Draw for ten minutes with no goal and no judgment. Scribble. Trace something you love. Fill a page with shapes. Let your hand move without asking it to be good.</p>
-
   <p>Notice what feels natural. Notice what feels interesting. That feeling is data. It is telling you something about who you are as an artist before you even know what that means.</p>
 
   <blockquote>The formula to become a great artist is really just plain old courage, standing on one's own feet, and a sincere love for the act of creation.</blockquote>
 
   <p>Fun comes before fundamentals. Once you are genuinely enjoying your time creating — then, and only then, do you look into ways to improve that practice.</p>
 
-  <div class="resource">
-    <div class="resource-icon">▶</div>
-    <div class="resource-body">
-      <p class="resource-tag">Resource Placement</p>
-      <p>[Place an introductory video here about finding enjoyment in art — something that captures the spirit of drawing for the love of it, not for results]</p>
+  <a class="video-card" href="https://www.youtube.com/watch?v=LNzgbrtwZYM" target="_blank" rel="noopener">
+    <p class="video-card-tag">Watch — The Why Behind the Practice</p>
+    <div class="video-card-inner">
+      <div class="video-thumb">
+        <img src="https://img.youtube.com/vi/LNzgbrtwZYM/hqdefault.jpg" alt="Peter Han — How to Become a Pro Artist Without Art School" loading="lazy">
+        <div class="play-btn">▶</div>
+      </div>
+      <div class="video-card-text">
+        <p class="video-title">Peter Han — How to Become a Pro Artist Without Art School</p>
+        <p class="video-desc">Peter Han on the mindset, the long game, and why you pursue this at all. He labels alot of the philosophy here that follows in this document.</p>
+        <p class="video-hint">Opens YouTube ↗</p>
+      </div>
     </div>
-  </div>
+  </a>
 
   <div class="mindset-check">
     <p class="mindset-label">Mindset — The Only Rule at This Stage</p>
@@ -407,19 +169,30 @@
 
 <div class="divider-text">foundations</div>
 
-<!-- ═══════════════════════════════ STAGE 1 ═══════════════════════════════ -->
-
+<!-- ══ STAGE 01 ══ -->
 <div class="stage">
   <p class="stage-label">Stage 01 — Foundations</p>
   <h2>Learning the Language.</h2>
 
   <p>Every artist learns to speak before they learn to say something. The exercises in this stage are your alphabet — the irreducible building blocks that everything else is built from. You are not practicing these to become technical. You are practicing them to make your hand obedient to your intention.</p>
-
   <p>Work through these in order. Not because the order is sacred, but because each one builds the physical and mental vocabulary that the next one requires. Come back to earlier exercises often. There is no graduating out of them.</p>
 
-  <!-- ── EXERCISE 1 ── -->
-  <h3>1. Linework — Teaching the Hand to Listen</h3>
+  <a class="video-card" href="https://www.youtube.com/watch?v=lpxQqD91c9M" target="_blank" rel="noopener">
+    <p class="video-card-tag">Building a Solid Foundation</p>
+    <div class="video-card-inner">
+      <div class="video-thumb">
+        <img src="https://img.youtube.com/vi/lpxQqD91c9M/hqdefault.jpg" alt="How to Build a Solid Foundation — Train Your Brain to Remember What You Draw" loading="lazy">
+        <div class="play-btn">▶</div>
+      </div>
+      <div class="video-card-text">
+        <p class="video-title">How to Build a Solid Foundation</p>
+        <p class="video-desc">How to train your brain to remember, recall, and truly learn the things you draw. This video is a great reminder of what the path ahead could look like, and is great grounding material.</p>
+        <p class="video-hint">Opens YouTube ↗</p>
+      </div>
+    </div>
+  </a>
 
+  <h3>1. Linework — Teaching the Hand to Listen</h3>
   <p>The line is the most fundamental unit of drawing. Before you can construct anything, your hand needs to understand what a controlled, intentional mark feels like.</p>
 
   <div class="exercise">
@@ -429,17 +202,7 @@
     <p>This hovering — this moment of finding the stroke before it touches the page — is one of the most important habits you will ever build. It teaches you to think before you mark. Do this with straight lines, curves, diagonals, and waves across full pages.</p>
   </div>
 
-  <div class="resource">
-    <div class="resource-icon">▶</div>
-    <div class="resource-body">
-      <p class="resource-tag">Resource Placement</p>
-      <p>[Place a video on linework fundamentals and mark-making here]</p>
-    </div>
-  </div>
-
-  <!-- ── EXERCISE 2 ── -->
   <h3>2. Ellipses — Control in Every Direction</h3>
-
   <p>If lines teach you to control direction, ellipses teach you to control form in space. They are also one of the most honest tests of hand confidence — there is nowhere to hide in an ellipse.</p>
 
   <div class="exercise">
@@ -449,17 +212,23 @@
     <p>Your arm draws ellipses, not your wrist. Feel the difference. The wrist creates tension. The arm creates flow.</p>
   </div>
 
-  <div class="resource">
-    <div class="resource-icon">▶</div>
-    <div class="resource-body">
-      <p class="resource-tag">Resource Placement</p>
-      <p>[Place a video on ellipse practice and rotational line control here]</p>
+  <a class="video-card" href="https://www.youtube.com/watch?v=f312sDwg770 target="_blank" rel="noopener">
+    <p class="video-card-tag">Dynamic Sketching 01</p>
+    <div class="video-card-inner">
+      <div class="video-thumb">
+        <img src="https://img.youtube.com/vi/f312sDwg770/hqdefault.jpg" alt="Dynamic Sketching - Lines & Ellipses" loading="lazy">
+        <div class="play-btn">▶</div>
+      </div>
+      <div class="video-card-text">
+        <p class="video-title">Dynamic Sketching - Lines & Ellipses</p>
+        <p class="video-desc">This is a video demonstration of the exercises we have just covered.</p>
+        <p class="video-hint">Opens YouTube ↗</p>
+      </div>
     </div>
-  </div>
+  </a>
 
-  <!-- ── EXERCISE 3 ── -->
+
   <h3>3. Organic Forms — The Beginning of Volume</h3>
-
   <p>A line is flat. A form is alive. This is where your drawing begins to breathe — where marks stop being marks and start being objects that exist in space.</p>
 
   <div class="exercise">
@@ -468,64 +237,71 @@
     <p>Draw a loose, irregular organic shape — no corners, no perfect geometry. Think of a stone, a cloud, a piece of driftwood. Now add contour lines that wrap around it. These lines are not decorative. They describe the surface, the weight, the roundness. Ask yourself with each contour: does this line suggest the form is curving toward me or away from me? The answer changes everything about where you place it.</p>
   </div>
 
-  <div class="resource">
-    <div class="resource-icon">▶</div>
-    <div class="resource-body">
-      <p class="resource-tag">Resource Placement</p>
-      <p>[Place a video on organic form construction and contour lines here]</p>
-    </div>
-  </div>
-
-  <!-- ── EXERCISE 4 ── -->
   <h3>4. Texture — Giving the Surface a Voice</h3>
-
   <p>Texture is how a drawing communicates material. It is the difference between something that looks like a rock and something that <em>feels</em> like a rock. More than that — texture is one of the first places your individual mark-making begins to show through. Two artists drawing the same texture will draw it differently. Pay attention to that.</p>
 
   <div class="exercise">
     <p class="exercise-label">Exercise</p>
     <h4>The Texture Sheet + Application</h4>
-    <p>Create a dedicated texture sheet. Fill separate sections with distinct textures — rough stone, smooth skin, woven fabric, bark, scales, fur — using only marks. No outlines defining them, just the marks themselves describing the surface. Once you have a library, return to your organic forms from the previous exercise. Apply a texture to one. Then another. Notice how texture immediately gives the surface a material identity. Notice how it changes the weight and presence of the form.</p>
+    <p>Create a dedicated texture sheet. Fill separate sections with distinct textures — rough stone, smooth skin, woven fabric, bark, scales, fur — using only marks. No outlines defining them, just the marks themselves describing the surface. Once you have a library, return to your organic forms from the previous exercise. Apply a texture to one. Then another. Notice how texture immediately gives the surface a material identity and how it changes the weight and presence of the form.</p>
   </div>
 
-  <div class="resource">
-    <div class="resource-icon">▶</div>
-    <div class="resource-body">
-      <p class="resource-tag">Resource Placement</p>
-      <p>[Place a video on texture rendering and mark vocabulary here]</p>
+  <a class="video-card" href="https://www.youtube.com/watch?v=0oFpESh9ANI target="_blank" rel="noopener">
+    <p class="video-card-tag">Dynamic Sketching 02</p>
+    <div class="video-card-inner">
+      <div class="video-thumb">
+        <img src="https://img.youtube.com/vi/0oFpESh9ANI/hqdefault.jpg" alt="Dynamic Sketching - Organic Forms & Textures" loading="lazy">
+        <div class="play-btn">▶</div>
+      </div>
+      <div class="video-card-text">
+        <p class="video-title">Dynamic Sketching - Organic forms & textures</p>
+        <p class="video-desc">This is a video demonstration of the exercises we have just covered.</p>
+        <p class="video-hint">Opens YouTube ↗</p>
+      </div>
     </div>
-  </div>
+  </a>
 
-  <!-- ── EXERCISE 5 ── -->
   <h3>5. Perspective & Shadow — Objects in the World</h3>
-
-  <p>Perspective is not a trick. It is a language for describing how objects relate to the space around them. Shadow is not decoration. It is the proof of a light source — the argument that your object exists in physical reality. Together, they are the difference between a symbol and a thing.</p>
+  <p>Perspective is not a math problem. It is a language for describing how objects relate to the space around them. You do not need to master technical drafting — you need to understand the logic well enough that it becomes intuitive. Shadow is not decoration. It is the proof of a light source, the argument that your object exists in physical reality.</p>
 
   <div class="exercise">
     <p class="exercise-label">Exercise</p>
     <h4>1-Point and 2-Point Construction + Intuitive Boxes</h4>
-    <p>Begin by constructing deliberate 1-point and 2-point perspective drawings. Set your horizon line. Place your vanishing points. Build forms methodically. Understand the rules before you bend them. Then — and this is important — practice drawing perspective boxes freehand, without a ruler, without marked vanishing points. The goal is intuition. You are building the ability to feel correct perspective, not just calculate it.</p>
+    <p>Begin by constructing deliberate 1-point and 2-point perspective drawings. Set your horizon line. Place your vanishing points. Build forms methodically. Understand the rules before you bend them. Then — practice drawing perspective boxes freehand, without a ruler, without marked vanishing points. The goal is intuition. You are building the ability to feel correct perspective, not just calculate it.</p>
     <p>Once your boxes are solid, define a light source. Cast shadows from your forms. Notice how overlapping forms create cast shadows that fall across other surfaces. That shadow edge is where depth lives.</p>
   </div>
 
-  <div class="resource">
-    <div class="resource-icon">▶</div>
-    <div class="resource-body">
-      <p class="resource-tag">Resource Placement</p>
-      <p>[Place a video on perspective fundamentals — 1-point, 2-point, and intuitive spatial drawing here]</p>
+  <a class="video-card" href="https://www.youtube.com/watch?v=K5ekpZHqiUU" target="_blank" rel="noopener">
+    <p class="video-card-tag">Watch — Perspective Without the Math</p>
+    <div class="video-card-inner">
+      <div class="video-thumb">
+        <img src="https://img.youtube.com/vi/K5ekpZHqiUU/hqdefault.jpg" alt="Understanding Perspective Intuitively" loading="lazy">
+        <div class="play-btn">▶</div>
+      </div>
+      <div class="video-card-text">
+        <p class="video-title">Understanding Perspective Intuitively</p>
+        <p class="video-desc">Perspective does not have to be a rigid formula. This breaks down how to feel spatial relationships and express them naturally — the approach this exercise is built around.</p>
+        <p class="video-hint">Opens YouTube ↗</p>
+      </div>
     </div>
-  </div>
+  </a>
 
-  <div class="resource">
-    <div class="resource-icon">▶</div>
-    <div class="resource-body">
-      <p class="resource-tag">Resource Placement</p>
-      <p>[Place a video on light, shadow, and cast shadow logic here]</p>
+  <a class="video-card" href="https://www.youtube.com/watch?v=5r5AUbde5Tw target="_blank" rel="noopener">
+    <p class="video-card-tag">Dynamic Sketching 03</p>
+    <div class="video-card-inner">
+      <div class="video-thumb">
+        <img src="https://img.youtube.com/vi/5r5AUbde5Tw/hqdefault.jpg" alt="Dynamic Sketching - Basic perspective & cast shadows" loading="lazy">
+        <div class="play-btn">▶</div>
+      </div>
+      <div class="video-card-text">
+        <p class="video-title">Dynamic Sketching - Basic perspective & Cast shadows</p>
+        <p class="video-desc">This is a video demonstration of the exercises we have just covered.</p>
+        <p class="video-hint">Opens YouTube ↗</p>
+      </div>
     </div>
-  </div>
+  </a>
 
-  <!-- ── EXERCISE 6 ── -->
   <h3>6. Interlocking Forms — The 5 Shapes in Conversation</h3>
-
   <p>This is where everything you have built begins to synthesize. You now know how to make marks, build volume, apply texture, and understand space. Now you learn to make forms interact — to cut, overlap, and interlock them into complex objects.</p>
 
   <div class="exercise">
@@ -535,19 +311,38 @@
     <p>Repeat this exercise with different arrangements. Let the compositions get more complex over time. You are building a visual mind, not just a skilled hand.</p>
   </div>
 
-  <div class="resource">
-    <div class="resource-icon">▶</div>
-    <div class="resource-body">
-      <p class="resource-tag">Resource Placement</p>
-      <p>[Place a video on form intersection, overlapping volumes, and compositional form-building here]</p>
+  <a class="video-card" href="https://www.youtube.com/watch?v=LrLqAh0bPOQ" target="_blank" rel="noopener">
+    <p class="video-card-tag">Dynamic Sketching 04 - Part 1</p>
+    <div class="video-card-inner">
+      <div class="video-thumb">
+        <img src="https://img.youtube.com/vi/LrLqAh0bPOQ/hqdefault.jpg" alt="Dynamic Sketching - Interlocking forms & line weight" loading="lazy">
+        <div class="play-btn">▶</div>
+      </div>
+      <div class="video-card-text">
+        <p class="video-title">Dynamic Sketching - Interlocking forms & line weight</p>
+        <p class="video-desc">This is a video demonstration of the exercises we have just covered.</p>
+        <p class="video-hint">Opens YouTube ↗</p>
+      </div>
     </div>
-  </div>
+  </a>
 
-  <!-- ── EXERCISE 7 ── -->
+  <a class="video-card" href="https://www.youtube.com/watch?v=shybtm7eRe4 target="_blank" rel="noopener">
+    <p class="video-card-tag">Dynamic Sketching 04 - Part 2</p>
+    <div class="video-card-inner">
+      <div class="video-thumb">
+        <img src="https://img.youtube.com/vi/shybtm7eRe4/hqdefault.jpg" alt="Dynamic Sketching - Interlocking forms & line weight" loading="lazy">
+        <div class="play-btn">▶</div>
+      </div>
+      <div class="video-card-text">
+        <p class="video-title">Dynamic Sketching - Interlocking forms & line weight</p>
+        <p class="video-desc">This is a video demonstration of the exercises we have just covered.</p>
+        <p class="video-hint">Opens YouTube ↗</p>
+      </div>
+    </div>
+  </a>
+
   <h3>7. Drawing From Observation — Using What You've Built</h3>
-
   <p>All of the above was preparation. Now you look at the world and draw what you see. Not what you think something looks like. Not what you remember it looks like. What it actually looks like, right now, in front of you.</p>
-
   <p>Observation is the great leveler. It does not care about your style or your technique or your taste. It only asks: <em>can you see clearly, and can you record honestly?</em></p>
 
   <div class="exercise">
@@ -557,40 +352,44 @@
     <p>Expand this practice to the world around you. Cafés. Parks. Your own hands. The sky. The more you draw from observation, the more your constructed drawings begin to carry the weight of real things.</p>
   </div>
 
-  <div class="resource">
-    <div class="resource-icon">▶</div>
-    <div class="resource-body">
-      <p class="resource-tag">Resource Placement</p>
-      <p>[Place a video on observational drawing practice and seeing as an artist here]</p>
+  <a class="video-card" href="https://www.youtube.com/watch?v=Zi4bsTqe3Lk" target="_blank" rel="noopener">
+    <p class="video-card-tag">Watch — Getting Started with Observational Drawing</p>
+    <div class="video-card-inner">
+      <div class="video-thumb">
+        <img src="https://img.youtube.com/vi/Zi4bsTqe3Lk/hqdefault.jpg" alt="How to Get Started with Observational Drawing" loading="lazy">
+        <div class="play-btn">▶</div>
+      </div>
+      <div class="video-card-text">
+        <p class="video-title">How to Get Started with Observational Drawing</p>
+        <p class="video-desc">A practical guide to seeing and recording what is actually in front of you — the skill that connects all of the exercises above to real-world drawing.</p>
+        <p class="video-hint">Opens YouTube ↗</p>
+      </div>
     </div>
-  </div>
+  </a>
 </div>
 
-<!-- ═══════════════════════════════ DANGER ZONE ═══════════════════════════════ -->
-
+<!-- ══ DANGER ZONE ══ -->
 <div class="danger-zone">
   <p class="danger-header">⚠ The Three Traps — Read This Before Continuing</p>
 
   <div class="danger-item">
     <h3>01 — Losing the Why Mid-Journey</h3>
     <p>Somewhere between your first exercise and your hundredth drawing, it is possible to forget why you started. The practice becomes mechanical. The joy evaporates. You are going through the motions without feeling anything.</p>
-    <p style="margin-top: 12px;">When this happens — and it will happen — stop. Do not push through by grinding harder. Go back to Stage Zero. Draw something purely for the fun of it. Draw your favorite character badly. Fill a page with nonsense. Reconnect with the thing that made you want to draw in the first place. The fundamentals will be there when you come back. Your love for the act is irreplaceable.</p>
+    <p style="margin-top:12px;">When this happens — and it will happen — stop. Do not push through by grinding harder. Go back to Stage Zero. Draw something purely for the fun of it. Reconnect with the thing that made you want to draw in the first place. The fundamentals will be there when you come back. Your love for the act is irreplaceable.</p>
   </div>
 
   <div class="danger-item">
     <h3>02 — Burning Out From Grinding Without Play</h3>
     <p>Mileage matters. Consistency matters. But there is a version of consistency that kills creativity — the kind that treats drawing like a debt to be paid rather than a practice to be loved. Drawing fifty ellipses a day out of obligation will not make you a better artist. Drawing fifty ellipses because you are genuinely curious about what happens when you push the exercise further — that will.</p>
-    <p style="margin-top: 12px;">Play is not the opposite of practice. Play is how learning actually happens. Lions learn to hunt through play. Do not put it away because you have decided you are being serious now.</p>
+    <p style="margin-top:12px;">Play is not the opposite of practice. Play is how learning actually happens. Lions learn to hunt through play. Do not put it away because you have decided you are being serious now.</p>
   </div>
 
   <div class="danger-item">
     <h3>03 — The Comparison Trap</h3>
     <p>Social media will show you artists who seem impossibly far ahead of you. Some of them are. Some of them have simply curated an image of effortlessness that does not reflect the years of bad drawings behind it. Either way — their progress is not information about your progress.</p>
-    <p style="margin-top: 12px;">You cannot feasibly compare yourself to anyone else. Everyone has their own unique life experience and their own path. You are completely and utterly unique in every sense of the word. The only comparison worth making is you now versus you three months ago. Everything else is noise.</p>
+    <p style="margin-top:12px;">You cannot feasibly compare yourself to anyone else. Everyone has their own unique life experience and their own path. You are completely and utterly unique in every sense of the word. The only comparison worth making is you now versus you three months ago. Everything else is noise.</p>
   </div>
 </div>
-
-<!-- ═══════════════════════════════ MINDSET CHECKPOINT ═══════════════════════════════ -->
 
 <div class="mindset-check">
   <p class="mindset-label">Mindset Checkpoint — Entering the Middle</p>
@@ -599,34 +398,45 @@
 
 <div class="divider-text">the middle path</div>
 
-<!-- ═══════════════════════════════ STAGE 2 ═══════════════════════════════ -->
-
+<!-- ══ STAGE 02 ══ -->
 <div class="stage">
   <p class="stage-label">Stage 02 — Seeing</p>
   <h2>Learning to Communicate Visually.</h2>
 
   <p>Fundamentals teach you to construct. This stage teaches you to <em>communicate</em>. There is a significant difference between a drawing that is technically correct and a drawing that says something. The bridge between those two things is visual communication — the understanding of how composition, line weight, value, and focus direct the viewer's attention and create meaning.</p>
-
   <p>This is where you stop thinking purely about <em>how</em> to make things and start thinking about <em>why</em> you are making them. Every mark in a drawing is a decision. Every decision either serves the image's purpose or it doesn't. This stage is about developing the judgment to know the difference.</p>
 
-  <div class="resource">
-    <div class="resource-icon">▶</div>
-    <div class="resource-body">
-      <p class="resource-tag">Resource Placement — Nathan Cooke</p>
-        <iframe 
-            width="100%" 
-            height="380" 
-            src="https://www.youtube.com/embed/7dCG8B2BQbk" 
-            title="Visual Communication Sketching with Nathan Cooke - Online class Summary"
-            frameborder="0" 
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-            allowfullscreen>
-        </iframe>
+  <a class="video-card" href="https://www.youtube.com/watch?v=jAG-3T3ZJQY" target="_blank" rel="noopener">
+    <p class="video-card-tag">Watch First — Visual Communication: Foundations</p>
+    <div class="video-card-inner">
+      <div class="video-thumb">
+        <img src="https://img.youtube.com/vi/jAG-3T3ZJQY/hqdefault.jpg" alt="Visual Communication Sketching with Nathan Cooke — Beginner" loading="lazy">
+        <div class="play-btn">▶</div>
+      </div>
+      <div class="video-card-text">
+        <p class="video-title">Visual Communication with Nathan Cooke — Beginner</p>
+        <p class="video-desc">The foundational version. How to use basic forms to communicate clearly — start here before moving to the intermediate material below.</p>
+        <p class="video-hint">Opens YouTube ↗</p>
+      </div>
     </div>
-  </div>
+  </a>
+
+  <a class="video-card" href="https://www.youtube.com/watch?v=7dCG8B2BQbk" target="_blank" rel="noopener">
+    <p class="video-card-tag">Watch Second — Visual Communication: Intermediate</p>
+    <div class="video-card-inner">
+      <div class="video-thumb">
+        <img src="https://img.youtube.com/vi/7dCG8B2BQbk/hqdefault.jpg" alt="Visual Communication Sketching with Nathan Cooke — Intermediate" loading="lazy">
+        <div class="play-btn">▶</div>
+      </div>
+      <div class="video-card-text">
+        <p class="video-title">Visual Communication with Nathan Cooke — Intermediate</p>
+        <p class="video-desc">More complex examples including drawing insects by understanding their underlying basic forms and contouring them — a direct extension of the organic forms exercise from Stage 01.</p>
+        <p class="video-hint">Opens YouTube ↗</p>
+      </div>
+    </div>
+  </a>
 
   <h3>What to Study in This Stage</h3>
-
   <ul>
     <li><strong>Composition</strong> — How does the eye move through your image? What is the most important thing, and does your drawing make that clear?</li>
     <li><strong>Line Weight</strong> — Heavy lines come forward. Light lines recede. Are you using this intentionally?</li>
@@ -638,39 +448,35 @@
   <div class="resource">
     <div class="resource-icon">▶</div>
     <div class="resource-body">
-      <p class="resource-tag">Resource Placement</p>
-      <p>[Place a video on composition and visual hierarchy here]</p>
+      <p class="resource-tag">Resource Slot — Composition & Visual Hierarchy</p>
+      <p>[I might add a video on composition and visual hierarchy here]</p>
     </div>
   </div>
 
   <div class="resource">
     <div class="resource-icon">▶</div>
     <div class="resource-body">
-      <p class="resource-tag">Resource Placement</p>
-      <p>[Place a video on value, light logic, and tonal range here]</p>
+      <p class="resource-tag">Resource Slot — Value, Light Logic & Tonal Range</p>
+      <p>[I might add a video on value, light logic, and tonal range here]</p>
     </div>
   </div>
 
   <p>Continue your observational drawing practice throughout this stage. Now, when you draw from life, you are not just recording — you are making choices about what to emphasize and what to let fade. You are directing the viewer's experience of the scene. That is the beginning of a voice.</p>
 </div>
 
-<!-- ═══════════════════════════════ BALANCE ═══════════════════════════════ -->
-
+<!-- ══ BALANCE ══ -->
 <div class="balance-section stage">
   <p class="stage-label">A Necessary Interruption — Balance</p>
   <h2>Life Is the Material.</h2>
 
   <p>This document would be incomplete — and frankly dishonest — if it did not stop here and say something that most art guides skip entirely: <strong>your life outside of drawing is not separate from your development as an artist. It is the foundation of it.</strong></p>
-
   <p>Your art will be a reflection of your knowledge, your experience, your observation, your likes and dislikes, your good taste, and your thinking. The real concentration is centered on you. Your work follows in the wake of what mental self-improvement you are making.</p>
-
-  <p>This means several things in practice:</p>
 
   <h3>Rest Is Not Lost Time</h3>
   <p>A creative mind that never rests produces diminishing work. Sleep is not laziness — it is the time your brain consolidates what you have practiced. A tired artist is a worse artist. Protect your sleep like a tool you depend on, because you do.</p>
 
   <h3>Play Outside of Art Feeds Art</h3>
-  <p>Travel. Walk somewhere new. Spend an afternoon doing nothing useful. Watch how light moves across a wall. Talk to someone with a completely different life from yours. These things will enter your work in ways you cannot plan and cannot replicate through studying alone. Peter Han did not become a more interesting artist by drawing more — he became one by going to Kenya, to Yellowstone, by caring about the world outside his studio. The drawing followed.</p>
+  <p>Travel. Walk somewhere new. Spend an afternoon doing nothing useful. Watch how light moves across a wall. Talk to someone with a completely different life from yours. These things will enter your work in ways you cannot plan and cannot replicate through studying alone. The drawing follows the life.</p>
 
   <h3>Difficult Things Build the Creative Brain</h3>
   <p>Doing difficult things — physical challenges, new skills, demanding experiences — is extremely healthy for your mind. Your brain's capacity for sustained creative effort grows when you push it through demanding tasks of any kind. An artist who only draws and nothing else is leaving something on the table.</p>
@@ -678,45 +484,39 @@
   <h3>Your Body Is Part of Your Practice</h3>
   <p>Drawing is physical. Muscle memory, grip, endurance, posture — these all affect the quality of your work over years and decades. Move your body. Be aware of how you sit, how you hold your tool, when you need to stop. You are the caretaker of your ability. It can only thrive as much as you are.</p>
 
-  <div class="resource">
-    <div class="resource-icon">▶</div>
-    <div class="resource-body">
-      <p class="resource-tag">Resource Placement</p>
-      <p>[Place a video or resource here about the artist's lifestyle — sustaining creativity long-term, mindfulness, physical health as creative practice]</p>
+  <a class="video-card" href="https://www.youtube.com/watch?v=ufgKkrL6YXY target="_blank" rel="noopener">
+    <p class="video-card-tag">Go live the life you're actually interested in.</p>
+    <div class="video-card-inner">
+      <div class="video-thumb">
+        <img src="https://img.youtube.com/vi/ufgKkrL6YXY/hqdefault.jpg" alt="Go live the life you're actually interested in." loading="lazy">
+        <div class="play-btn">▶</div>
+      </div>
+      <div class="video-card-text">
+        <p class="video-title">Go live the life you're actually interested in.</p>
+        <p class="video-desc">This video covers some great practices to create a more interesting life for yourself. A life that nurtures your creativity within the pre-existing day-to-day cycle.</p>
+        <p class="video-hint">Opens YouTube ↗</p>
+      </div>
     </div>
-  </div>
+  </a>
+
 </div>
 
 <div class="divider-text">voice</div>
 
-<!-- ═══════════════════════════════ STAGE 3 ═══════════════════════════════ -->
-
+<!-- ══ STAGE 03 ══ -->
 <div class="stage">
   <p class="stage-label">Stage 03 — Voice</p>
   <h2>Becoming Yourself.</h2>
 
   <p>There is no technique for this stage. There is no exercise you can complete that deposits voice into your work like a coin in a machine. Voice is what accumulates when everything else has been practiced long enough that you stop thinking about it — and what is left is <em>you</em>.</p>
-
   <p>You will know you are here because you will start making decisions in your work that you cannot fully explain. You will choose a line not because it is correct but because it <em>feels right</em>. You will simplify something that a beginner would have detailed, not because you forgot how to detail it but because your judgment is telling you the image is better without it. That judgment is your voice developing.</p>
 
   <h3>What Individual Expression Actually Is</h3>
-
   <p>Individuality of expression is an artist's most valuable asset. You could make no more fatal error than to attempt to duplicate, for the sake of duplication alone. Another artist's style is a crutch — useful until you can walk alone, then something to set down.</p>
-
   <p>Your influences are not your voice. Your influences are the raw material your voice is built from. Every artist you have studied, every image that moved you, every technique that clicked — these are ingredients. What you make from them is yours.</p>
 
-  <div class="resource">
-    <div class="resource-icon">▶</div>
-    <div class="resource-body">
-      <p class="resource-tag">Resource Placement</p>
-      <p>[Place a video on finding your artistic voice and individual expression here]</p>
-    </div>
-  </div>
-
   <h3>The Ongoing Questions</h3>
-
   <p>Voice is not a destination — it is a practice of honest self-reflection. Keep asking:</p>
-
   <ul>
     <li>Who do I want to become? What kind of person do I want to be?</li>
     <li>What subjects genuinely interest me — not what should interest me, what actually does?</li>
@@ -724,16 +524,10 @@
     <li>Where does my work feel most like me, and where does it feel borrowed?</li>
     <li>What am I trying to say?</li>
   </ul>
-
   <p>You will not answer these once. You will answer them repeatedly, at different points in your development, and the answers will change. That is not failure. That is growth.</p>
-
-  <div class="resource">
-    <div class="resource-icon">▶</div>
-    <div class="resource-body">
-      <p class="resource-tag">Resource Placement</p>
-      <p>[Place a video or lecture about the long-term artist's philosophy — sustaining practice, evolving identity, the creative life]</p>
-    </div>
-  </div>
+<div>
+<p>It is up to you what you practice. mileage is the most important thing in this endeavor, so choose something that helps you draw alot.<p>
+<ul> Know yourself. </ul>
 
   <div class="mindset-check">
     <p class="mindset-label">Mindset Checkpoint — The Final One</p>
@@ -741,22 +535,15 @@
   </div>
 </div>
 
-<!-- ═══════════════════════════════ CLOSING ═══════════════════════════════ -->
-
-<hr class="divider">
+<!-- ══ CLOSING ══ -->
 
 <div class="closing">
   <p>There is no final stage in this document. That is intentional.</p>
-
   <p>Mastery is not a room you enter and close the door behind you. It is a way of moving through the practice — with more confidence, more intention, more honesty than before. The artist who has "arrived" is the one who stopped growing. Curiosity is what keeps the work alive.</p>
-
   <p>The path described here — from fun, through foundations, through seeing, into voice — is one path. Yours may wind differently. You may spend years in one stage that someone else passed through in months. You may find that you return to earlier stages again and again, and each time something new opens up. That is not regression. That is how mastery actually works.</p>
-
   <p>You have the answers. You always did. Everything in this document was only ever an attempt to help you find them.</p>
-
   <p>Now go draw something.</p>
-
-  <p class="sig">— Grimm</p>
+  <span class="sig">— Grimm</span>
 </div>
 
 </body>
